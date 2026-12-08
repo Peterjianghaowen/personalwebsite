@@ -1,0 +1,51 @@
+{
+  "selected_model": "Gradient boosting",
+  "selected_parameters": {
+    "Random forest": {
+      "model": "Random forest",
+      "parameters": "{\"max_depth\": null, \"min_samples_leaf\": 2}",
+      "MAE": 41.641032558034254,
+      "RMSE": 66.65498821780906,
+      "R2": 0.916775938063952,
+      "bias": -15.530343517392428
+    },
+    "Gradient boosting": {
+      "model": "Gradient boosting",
+      "parameters": "{\"max_leaf_nodes\": 31, \"l2_regularization\": 0.0}",
+      "MAE": 40.10588948522659,
+      "RMSE": 61.01264900629849,
+      "R2": 0.9302694068732058,
+      "bias": -19.33614517656095
+    }
+  },
+  "baseline_validation": {
+    "MAE": 125.53846712016272,
+    "RMSE": 168.5505287861052,
+    "R2": 0.46783802980676026,
+    "bias": -121.74912120115975
+  },
+  "features": [
+    "hr",
+    "weekday",
+    "workingday",
+    "holiday",
+    "mnth",
+    "yr",
+    "temp",
+    "hum",
+    "windspeed",
+    "weathersit"
+  ],
+  "test_MAE_reduction_percent": 42.460491891545914,
+  "day_block_MAE_difference_CI": [
+    -42.213623529876735,
+    -26.25930218493563
+  ],
+  "python": "3.12.4",
+  "sklearn": "1.9.1",
+  "pandas": "3.1.2",
+  "numpy": "2.5.5",
+  "matplotlib": "3.11.2",
+  "raw_sha256": "b70182d0d0508e9abbb79306ce5c0cec34869000f8220175ac83d11dbe845401",
+  "seed": 6400
+}

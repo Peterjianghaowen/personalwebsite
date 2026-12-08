@@ -39,7 +39,7 @@
     "href": "blog/index.html",
     "title": "Blog",
     "section": "",
-    "text": "Can a More Cautious Stock Picker Beat a Simple Average?\n\n\nGradient boosting, honest holdouts, and the distance between prediction and profit\n\n\n\n\n\n\n\n\nNov 16, 2026\n\n\nHaowen Jiang\n\n\n\n\n\n\n\n\n\n\n\n\nHow Much Evidence Does a Survey Buy? Confidence Intervals, Coverage and Hypothesis Tests\n\n\n\n\n\n\n\n\n\n\n\nOct 31, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nHow Much Life Does an Extra Dollar Buy? The Health-Income Curve in 154 Countries\n\n\n\n\n\n\n\n\n\n\n\nOct 26, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nHow Much of a Parent’s Success Does a Child Inherit? Matching Parents and Children with SQL\n\n\n\n\n\n\n\n\n\n\n\nOct 25, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nHow Far Does Center City’s Prosperity Reach? Mapping Income Across Philadelphia’s Neighborhoods\n\n\n\n\n\n\n\n\n\n\n\nOct 19, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nDid Brexit Leave the UK Behind? Output, Investment, and Trade Against the G7\n\n\n\n\n\n\n\n\n\n\n\nOct 5, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nWhere Did the Pandemic Hit Hardest? State Unemployment in the CPS, 2019-2026\n\n\n\n\n\n\n\n\n\n\n\nSep 26, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nAre NBA Salaries Efficient? Scraping Stats and Contracts to Find Mispriced Players\n\n\n\n\n\n\n\n\n\n\n\nSep 21, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nOne Theorem, Four Lemmas: The Envelope Theorem in Microeconomics\n\n\n\n\n\n\n\n\n\n\n\nSep 14, 2026\n\n\n\n\n\nNo matching items"
+    "text": "Learning the Bike Rush: Can Machine Learning Beat the Calendar?\n\n\nTwo tree ensembles, a practical baseline, and a test on future months\n\n\n\n\n\n\n\n\nDec 7, 2026\n\n\nHaowen Jiang\n\n\n\n\n\n\n\n\n\n\n\n\nCan a More Cautious Stock Picker Beat a Simple Average?\n\n\nGradient boosting, honest holdouts, and the distance between prediction and profit\n\n\n\n\n\n\n\n\nNov 16, 2026\n\n\nHaowen Jiang\n\n\n\n\n\n\n\n\n\n\n\n\nHow Much Evidence Does a Survey Buy? Confidence Intervals, Coverage and Hypothesis Tests\n\n\n\n\n\n\n\n\n\n\n\nOct 31, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nHow Much Life Does an Extra Dollar Buy? The Health-Income Curve in 154 Countries\n\n\n\n\n\n\n\n\n\n\n\nOct 26, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nHow Much of a Parent’s Success Does a Child Inherit? Matching Parents and Children with SQL\n\n\n\n\n\n\n\n\n\n\n\nOct 25, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nHow Far Does Center City’s Prosperity Reach? Mapping Income Across Philadelphia’s Neighborhoods\n\n\n\n\n\n\n\n\n\n\n\nOct 19, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nDid Brexit Leave the UK Behind? Output, Investment, and Trade Against the G7\n\n\n\n\n\n\n\n\n\n\n\nOct 5, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nWhere Did the Pandemic Hit Hardest? State Unemployment in the CPS, 2019-2026\n\n\n\n\n\n\n\n\n\n\n\nSep 26, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nAre NBA Salaries Efficient? Scraping Stats and Contracts to Find Mispriced Players\n\n\n\n\n\n\n\n\n\n\n\nSep 21, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nOne Theorem, Four Lemmas: The Envelope Theorem in Microeconomics\n\n\n\n\n\n\n\n\n\n\n\nSep 14, 2026\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "blog/posts/post3/index.html",
@@ -586,5 +586,61 @@
     "title": "Can a More Cautious Stock Picker Beat a Simple Average?",
     "section": "Sources and reproducibility",
     "text": "Sources and reproducibility\n\nClass model archived by Changlin Du.\nCached prices and classroom results. Prices originate from Yahoo Finance; the repository fixes the downloaded vintage.\nMichael Li’s example and Changlin Du’s example informed the assignment context. The 2025 holdout, revision, code, and evaluations here are separate work.\nCode, cached data, and generated results. The README documents commands, predictor definitions, purged splits, and transaction-cost accounting. XGBoost is fitted through Python; R prepares the data, evaluates portfolios, and renders the figures."
+  },
+  {
+    "objectID": "blog/posts/post10/index.html",
+    "href": "blog/posts/post10/index.html",
+    "title": "Learning the Bike Rush: Can Machine Learning Beat the Calendar?",
+    "section": "",
+    "text": "An empty bike dock during the morning commute is a prediction problem with a practical consequence. Can a model estimate hourly rental demand more accurately than a timetable-based average? Better estimates could help plan staffing and bike availability. I compare random forests and gradient boosting against a simple calendar benchmark, treating later months as genuinely unseen data."
+  },
+  {
+    "objectID": "blog/posts/post10/index.html#the-planning-question",
+    "href": "blog/posts/post10/index.html#the-planning-question",
+    "title": "Learning the Bike Rush: Can Machine Learning Beat the Calendar?",
+    "section": "",
+    "text": "An empty bike dock during the morning commute is a prediction problem with a practical consequence. Can a model estimate hourly rental demand more accurately than a timetable-based average? Better estimates could help plan staffing and bike availability. I compare random forests and gradient boosting against a simple calendar benchmark, treating later months as genuinely unseen data."
+  },
+  {
+    "objectID": "blog/posts/post10/index.html#data-and-an-honest-test",
+    "href": "blog/posts/post10/index.html#data-and-an-honest-test",
+    "title": "Learning the Bike Rush: Can Machine Learning Beat the Calendar?",
+    "section": "Data and an honest test",
+    "text": "Data and an honest test\nI use the UCI Bike Sharing dataset, contributed by Hadi Fanaee-T: 17,379 recorded hourly observations from Capital Bikeshare in Washington, D.C., during 2011–2012. The target is total hourly rentals, cnt. Inputs are hour, weekday, working-day status, holiday, month, year, temperature, humidity, wind speed, and weather category. I exclude casual and registered: they sum to the answer and would leak the target.\nTraining covers January 2011–June 2012 (13,003 rows); validation covers July–September 2012 (2,208); the final test covers October–December 2012 (2,168). Missing hours are not filled with invented zeros. Results describe recorded hours, not a complete uninterrupted series.\nWeather is observed for the target hour. This is therefore a conditional demand prediction exercise, not a demonstrated day-ahead forecast. Operational use would require weather forecasts and a new evaluation incorporating their errors."
+  },
+  {
+    "objectID": "blog/posts/post10/index.html#three-approaches",
+    "href": "blog/posts/post10/index.html#three-approaches",
+    "title": "Learning the Bike Rush: Can Machine Learning Beat the Calendar?",
+    "section": "Three approaches",
+    "text": "Three approaches\nThe benchmark predicts the historical mean for each hour × working-day combination. It already captures commuting schedules, making it more useful than a single overall mean.\nA random forest averages 200 trees trained on bootstrap samples, reducing the instability of individual trees. Gradient boosting adds 200 small trees sequentially to correct previous errors. Both can learn interactions: 8 a.m. means something different on a weekday than on Sunday.\nI compare four configurations per algorithm using validation mean absolute error (MAE). The forest varies depth (12 or unrestricted) and minimum leaf size (2 or 10); boosting varies maximum leaves (15 or 31) and L2 regularization (0 or 10), with learning rate 0.08. The winners are unrestricted depth/leaf size 2 and 31 leaves/no L2 penalty. Boosting wins validation: 40.1 versus 41.6 rentals/hour. I select it before examining test outcomes, then refit both models and the benchmark on all pre-October data. No test-based tuning follows."
+  },
+  {
+    "objectID": "blog/posts/post10/index.html#what-survives-out-of-sample",
+    "href": "blog/posts/post10/index.html#what-survives-out-of-sample",
+    "title": "Learning the Bike Rush: Can Machine Learning Beat the Calendar?",
+    "section": "What survives out of sample?",
+    "text": "What survives out of sample?\n\n\n\nModel\nMAE ↓\nRMSE ↓\nR² ↑\n\n\n\n\nCalendar average\n80.0\n119.6\n0.648\n\n\nRandom forest\n48.5\n74.3\n0.864\n\n\nGradient boosting\n46.0\n71.3\n0.875\n\n\n\nMAE and RMSE are rentals per recorded hour; RMSE penalizes large misses more strongly. All rows use the same test observations.\n\n\n\nBoosting reduces average error relative to the calendar benchmark.\n\n\nBoosting lowers test MAE by 42.5%, from 80.0 to 46.0 rentals/hour. Its advantage over the forest is much smaller. The baseline pools older demand levels and underpredicts by 34.5 rentals/hour on average; some improvement comes from adapting to changing demand, not simply learning a better clock. A recent-window baseline would be a useful future comparison.\n\n\n\nAverage observed and predicted demand by hour in the test period; these are averages, not individual-day forecasts.\n\n\nBoosting captures the two working-day peaks and the broader weekend peak, but still misses some rush-hour demand. Performance is not uniform: its MAE rises from 40.9 in October to 52.5 in December, when the forest is slightly better. One quarter cannot establish permanent superiority."
+  },
+  {
+    "objectID": "blog/posts/post10/index.html#what-is-the-model-using",
+    "href": "blog/posts/post10/index.html#what-is-the-model-using",
+    "title": "Learning the Bike Rush: Can Machine Learning Beat the Calendar?",
+    "section": "What is the model using?",
+    "text": "What is the model using?\nI shuffle related predictors together and measure the increase in test MAE, repeating each shuffle 20 times. This preserves relationships within each group while disrupting its connection to demand.\n\n\n\nGrouped permutation importance for the validation-selected boosting model. Error bars show one standard deviation across shuffles, not confidence intervals.\n\n\nShuffling hour/day-type information increases MAE by 137.9 rentals/hour; shuffling weather adds 35.8. The model relies heavily on schedules, with weather providing additional information. This measures predictive dependence, not causation. Shuffles can create unrealistic combinations across groups, and correlated predictors complicate attribution. Year has zero importance here because every test observation is from 2012—not because year never matters."
+  },
+  {
+    "objectID": "blog/posts/post10/index.html#the-takeaway",
+    "href": "blog/posts/post10/index.html#the-takeaway",
+    "title": "Learning the Bike Rush: Can Machine Learning Beat the Calendar?",
+    "section": "The takeaway",
+    "text": "The takeaway\nI would choose boosting for a further operational pilot because it wins the prespecified validation comparison and retains lower overall test error. It is not ready to allocate bikes by itself: these are systemwide rentals, not station-level shortages or unmet demand. Deployment would need station data, forecast weather, and explicit costs of too few versus too many bikes. The useful result is that flexible models improve on a meaningful baseline, while honest evaluation keeps that improvement in perspective."
+  },
+  {
+    "objectID": "blog/posts/post10/index.html#code-and-sources",
+    "href": "blog/posts/post10/index.html#code-and-sources",
+    "title": "Learning the Bike Rush: Can Machine Learning Beat the Calendar?",
+    "section": "Code and sources",
+    "text": "Code and sources\nReproducible analysis repository · Download test predictions\nData: Hadi Fanaee-T, Bike Sharing, UCI Machine Learning Repository, doi:10.24432/C5W894, CC BY 4.0. Methods: scikit-learn ensemble documentation and permutation importance. The repository includes the original archive, checksum, all tuning scores, split checks, and scripts that generate these figures and numerical claims."
   }
 ]
