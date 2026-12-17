@@ -1,0 +1,52 @@
+---
+title: "Does a Surprise Rate Hike Slow U.S. Industry?"
+subtitle: "One year later, the answer depends on what the Fed knew that month."
+author: Haowen Jiang
+date: 2026-12-17
+categories: [macroeconomics, Bayesian inference, Python]
+image: assets/responses.png
+format:
+  html:
+    theme: flatly
+    toc: true
+---
+
+A factory gets a rush of orders. The Federal Reserve sees demand heating up and raises rates. A year later the factory is still busy. Did higher borrowing costs help the factory? To answer that, we need to know how busy it would have been without the rate hike.
+
+I ask what happens to U.S. industrial production and consumer prices after an **unexpected quarter-point increase in the federal funds rate**. The hardest part is deciding which increases count as surprises.
+
+## What did the Fed know?
+
+I use monthly U.S. data from FRED for January 1984 through December 2007, ending before the near-zero policy rates of the financial crisis. [Industrial production](https://fred.stlouisfed.org/series/INDPRO) tracks real industrial activity, [CPI](https://fred.stlouisfed.org/series/CPIAUCSL) measures consumer prices and the [effective federal funds rate](https://fred.stlouisfed.org/series/FEDFUNDS) captures overnight borrowing costs. I use monthly log changes times 100 for the first two series and the rate in percentage points. December 1983 supplies the starting levels.
+
+A vector autoregression (VAR) predicts each variable from six months of all three series. That leaves 282 months to estimate the equations. Their forecast errors can move together. A positive rate error could reflect strong demand, an independent policy decision, or both. Different combinations of shocks can produce the same error covariance, so the forecasts alone cannot tell those stories apart.
+
+I impose a timing assumption using a triangular (Cholesky) decomposition. Production comes first, prices second and the rate last. Prices can respond to production within the month. The Fed can react to both, while production and prices respond to policy only from the next month. Orders and price lists take time to change. The stronger assumption is that policymakers can gauge current conditions before the official figures arrive.
+
+## How much uncertainty is there?
+
+I standardize the series. My Bayesian prior pulls longer lags more strongly toward zero and favors persistence in the funds rate. An inverse-Wishart prior allows the forecast errors to be correlated. The Gaussian likelihood measures how well a proposed set of coefficients and covariances fits the data. Combining it with the prior gives the posterior.
+
+The two sets of parameters depend on one another. Markov chain Monte Carlo (MCMC) makes the joint distribution manageable. A Gibbs sampler draws coefficients given the current covariance, then draws a new covariance using the resulting errors. I ran four chains from different starting covariances and discarded the first 1,000 draws of each.
+
+![Each strip follows one chain's estimate of the one-year production response.](assets/chains.png)
+
+Across 57 coefficients, six unique covariance entries and the one-year production response, the largest split R-hat was 1.0005. The smallest estimated effective sample size was 10,251 out of 12,000 retained draws. The chains agree closely and show little persistent drift. These checks address sampling accuracy. They cannot validate my timing assumption.
+
+## What happens over three years?
+
+For each draw I compare two paths with identical starting conditions. One gets a 0.25 percentage point policy shock at month zero. Both then evolve without further shocks. I add up growth and inflation differences to recover approximate percentage gaps in production and price **levels**. The shaded band spans the middle 90% of posterior responses at each month.
+
+![Responses to a 25-basis-point shock. The solid line and band put the rate last. The dashed line puts it first.](assets/responses.png)
+
+The median rate gap reaches 0.36 percentage points at six months. Higher financing costs could gradually discourage equipment purchases. At one year the estimated production gap is −0.072% [−0.200%, +0.060%], with 82.2% of draws below zero. At two years it is −0.178% [−0.393%, +0.044%]. A slowdown looks plausible, but both intervals include zero.
+
+The CPI gap at one year is +0.076% [+0.028%, +0.129%]. This “price puzzle” could arise if the Fed anticipated inflation using information missing from my model, such as commodity prices. Some apparent policy surprises may therefore contain news about future inflation.
+
+## Flip the timing assumption
+
+Putting the rate first rules out a same-month policy response to production and price shocks. It lets industry react immediately. With the same draws, the one-year production estimate becomes +0.051% [−0.108%, +0.225%]. Now some strong-demand months may count as positive policy shocks, just like the factory example.
+
+**My takeaway** is that the direction of the one-year estimate hinges on what we assume the Fed knew. I would look next at market surprises around policy announcements before attributing a factory slowdown to monetary policy alone.
+
+[Code, frozen data, posterior summaries and replication instructions](https://github.com/Peterjianghaowen/blog11-bayesian-svar)
